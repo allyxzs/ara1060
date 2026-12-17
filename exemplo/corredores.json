@@ -1,0 +1,31 @@
+{
+  "corridors": [
+    {
+      "name": "Av. Central",
+      "mode": "bus",
+      "speed_kmh": 21,
+      "target_kmh": 30,
+      "buses_per_hour": 40,
+      "bike_count": 280,
+      "incidents": 0
+    },
+    {
+      "name": "Ciclovia do Rio",
+      "mode": "bike",
+      "speed_kmh": 17,
+      "target_kmh": 20,
+      "buses_per_hour": 0,
+      "bike_count": 760,
+      "incidents": 0
+    },
+    {
+      "name": "Marginal Sul",
+      "mode": "car",
+      "speed_kmh": 29,
+      "target_kmh": 60,
+      "buses_per_hour": 4,
+      "bike_count": 30,
+      "incidents": 3
+    }
+  ]
+}
