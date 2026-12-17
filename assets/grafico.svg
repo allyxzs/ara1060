@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 536" font-family="system-ui,sans-serif">
+<rect width="880" height="536" fill="#070b12"/>
+<text x="40" y="48" fill="#eef4f8" font-size="26" font-weight="700">Corridor speed vs target (km/h)</text>
+<text x="40" y="76" fill="#9db0bd" font-size="15">ARA 1060 Urban Mobility Monitor · demo snapshot</text>
+<text x="40" y="112" fill="#eef4f8" font-size="16">Av. Central</text>
+<rect x="40" y="122" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="122" width="416" height="14" rx="7" fill="#ffb020"/>
+<text x="580" y="134" fill="#ffb020" font-size="16" font-weight="700">24 / 30 km/h · warn</text>
+<text x="40" y="176" fill="#eef4f8" font-size="16">Marginal Norte</text>
+<rect x="40" y="186" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="186" width="327" height="14" rx="7" fill="#ffb020"/>
+<text x="580" y="198" fill="#ffb020" font-size="16" font-weight="700">38 / 60 km/h · warn</text>
+<text x="40" y="240" fill="#eef4f8" font-size="16">Ciclovia do Rio</text>
+<rect x="40" y="250" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="250" width="468" height="14" rx="7" fill="#c6f542"/>
+<text x="580" y="262" fill="#c6f542" font-size="16" font-weight="700">18 / 20 km/h · ok</text>
+<text x="40" y="304" fill="#eef4f8" font-size="16">Av. Paulista</text>
+<rect x="40" y="314" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="314" width="296" height="14" rx="7" fill="#ff5c5c"/>
+<text x="580" y="326" fill="#ff5c5c" font-size="16" font-weight="700">16 / 28 km/h · alert</text>
+<text x="40" y="368" fill="#eef4f8" font-size="16">Anel Viário</text>
+<rect x="40" y="378" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="378" width="384" height="14" rx="7" fill="#ffb020"/>
+<text x="580" y="390" fill="#ffb020" font-size="16" font-weight="700">52 / 70 km/h · warn</text>
+<text x="40" y="432" fill="#eef4f8" font-size="16">Linha Verde BRT</text>
+<rect x="40" y="442" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="442" width="462" height="14" rx="7" fill="#c6f542"/>
+<text x="580" y="454" fill="#c6f542" font-size="16" font-weight="700">31 / 35 km/h · ok</text>
+</svg>
